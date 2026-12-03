@@ -1,0 +1,19 @@
+# Optional advanced-AI dependencies for later implementation phases.
+# Install only when you begin the corresponding modules.
+langchain
+langgraph
+langchain-community
+langchain-chroma
+chromadb
+sentence-transformers
+rank-bm25
+ragas
+langsmith
+mcp
+pymupdf
+python-docx
+sqlalchemy
+alembic
+psycopg[binary]
+redis
+pytest
