@@ -1,6 +1,25 @@
+# Environment and secrets
 .env
+.env.*
+!.env.example
+
+# Python environments
 .venv/
 venv/
+
+# Python generated files
 __pycache__/
-.pytest_cache/
 *.py[cod]
+.pytest_cache/
+*.egg-info/
+
+# Generated RAG vector databases
+data/chroma_db/
+data/chroma_db_test/
+
+# Downloaded legal source documents
+data/raw/
+
+# Temporary backups and diagnostics
+*.backup
+response_encoding_test.txt

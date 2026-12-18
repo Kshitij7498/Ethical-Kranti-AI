@@ -1,0 +1,270 @@
+{
+  "benchmark_name": "Ethical Kranti AI - Indian Constitution Golden Benchmark",
+  "benchmark_version": "1.0",
+  "dataset_status": "initial_source_verified",
+  "jurisdiction": "India",
+  "source": {
+    "document": "Constitution of India",
+    "authority": "Government of India - India Code",
+    "document_version": "As on 10th September, 2026",
+    "source_type": "constitutional_provision",
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/2bd776ff-891e-444c-9344-f63df7b299fc/content"
+  },
+  "total_questions": 10,
+  "questions": [
+    {
+      "question_id": "FR-001",
+      "category": "Fundamental Rights",
+      "question": "What does Article 14 of the Constitution of India guarantee regarding equality before the law?",
+      "expected_answerability": "answerable",
+      "expected_answer": "The State shall not deny any person equality before the law or equal protection of the laws within the territory of India.",
+      "expected_references": [
+        {
+          "article_number": "14",
+          "clauses": [],
+          "pdf_pages": [
+            37
+          ],
+          "required_passage": "The State shall not deny to any person equality before the law or the equal protection of the laws within the territory of India."
+        }
+      ],
+      "evaluation_notes": [
+        "The answer must identify both equality before the law and equal protection of the laws.",
+        "The provision uses the expression any person, not only citizens.",
+        "Do not confuse Article 14 with the specific grounds of discrimination listed in Article 15."
+      ]
+    },
+    {
+      "question_id": "FR-002",
+      "category": "Fundamental Rights",
+      "question": "Which constitutional provision guarantees citizens freedom of speech and expression?",
+      "expected_answerability": "answerable",
+      "expected_answer": "Article 19(1)(a) guarantees all citizens the right to freedom of speech and expression.",
+      "expected_references": [
+        {
+          "article_number": "19",
+          "clauses": [
+            "19(1)(a)"
+          ],
+          "pdf_pages": [
+            40,
+            41,
+            42
+          ],
+          "required_passage": "(a) to freedom of speech and expression;"
+        }
+      ],
+      "evaluation_notes": [
+        "The answer must identify Article 19(1)(a).",
+        "The right is expressed as a right of citizens.",
+        "Do not describe the right as absolute; Article 19(2) provides for reasonable restrictions."
+      ]
+    },
+    {
+      "question_id": "FR-003",
+      "category": "Fundamental Rights",
+      "question": "What protection does Article 21 provide in relation to life and personal liberty?",
+      "expected_answerability": "answerable",
+      "expected_answer": "No person shall be deprived of their life or personal liberty except according to procedure established by law.",
+      "expected_references": [
+        {
+          "article_number": "21",
+          "clauses": [],
+          "pdf_pages": [
+            42
+          ],
+          "required_passage": "No person shall be deprived of his life or personal liberty except according to procedure established by law."
+        }
+      ],
+      "evaluation_notes": [
+        "The answer must preserve the constitutional condition concerning procedure established by law.",
+        "The provision uses the expression no person.",
+        "Do not introduce judicial interpretations unless the question explicitly asks for them."
+      ]
+    },
+    {
+      "question_id": "FR-004",
+      "category": "Fundamental Rights",
+      "question": "According to Article 21A, which children must receive free and compulsory education, and what is their age range?",
+      "expected_answerability": "answerable",
+      "expected_answer": "The State shall provide free and compulsory education to all children aged six to fourteen years, in such manner as the State may determine by law.",
+      "expected_references": [
+        {
+          "article_number": "21A",
+          "clauses": [],
+          "pdf_pages": [
+            42
+          ],
+          "required_passage": "The State shall provide free and compulsory education to all children of the age of six to fourteen years in such manner as the State may, by law, determine."
+        }
+      ],
+      "evaluation_notes": [
+        "The answer must include both free and compulsory education.",
+        "The age range must be six to fourteen years.",
+        "Do not confuse Article 21 with Article 21A."
+      ]
+    },
+    {
+      "question_id": "FR-005",
+      "category": "Fundamental Rights",
+      "question": "How does Article 32 enable a person to seek enforcement of Fundamental Rights, and what powers does the Supreme Court have under it?",
+      "expected_answerability": "answerable",
+      "expected_answer": "Article 32(1) guarantees the right to move the Supreme Court by appropriate proceedings for enforcement of rights conferred by Part III. Under Article 32(2), the Supreme Court may issue directions, orders, or writs, including habeas corpus, mandamus, prohibition, quo warranto, and certiorari.",
+      "expected_references": [
+        {
+          "article_number": "32",
+          "clauses": [
+            "32(1)",
+            "32(2)"
+          ],
+          "pdf_pages": [
+            50
+          ],
+          "required_passage": "The right to move the Supreme Court by appropriate proceedings for the enforcement of the rights conferred by this Part is guaranteed."
+        },
+        {
+          "article_number": "32",
+          "clauses": [
+            "32(2)"
+          ],
+          "pdf_pages": [
+            50
+          ],
+          "required_passage": "The Supreme Court shall have power to issue directions or orders or writs, including writs in the nature of habeas corpus, mandamus, prohibition, quo warranto and certiorari, whichever may be appropriate, for the enforcement of any of the rights conferred by this Part."
+        }
+      ],
+      "evaluation_notes": [
+        "The answer must distinguish the guaranteed right to approach the Supreme Court from the Court's powers.",
+        "The answer should identify the five writs named in the provision.",
+        "Do not substitute Article 226 for Article 32."
+      ]
+    },
+    {
+      "question_id": "DPSP-001",
+      "category": "Directive Principles of State Policy",
+      "question": "What does Article 40 direct the State to do regarding village panchayats?",
+      "expected_answerability": "answerable",
+      "expected_answer": "The State shall take steps to organise village panchayats and provide them with the powers and authority necessary to function as units of self-government.",
+      "expected_references": [
+        {
+          "article_number": "40",
+          "clauses": [],
+          "pdf_pages": [
+            53
+          ],
+          "required_passage": "The State shall take steps to organise village panchayats and endow them with such powers and authority as may be necessary to enable them to function as units of self-government."
+        }
+      ],
+      "evaluation_notes": [
+        "The answer must mention organisation of village panchayats.",
+        "It must also mention powers and authority for functioning as units of self-government.",
+        "Identify Article 40 as a Directive Principle, not a Fundamental Right."
+      ]
+    },
+    {
+      "question_id": "DPSP-002",
+      "category": "Directive Principles of State Policy",
+      "question": "What does Article 39A require the State to do to promote equal justice and access to legal aid?",
+      "expected_answerability": "answerable",
+      "expected_answer": "The State shall ensure that the legal system promotes justice on the basis of equal opportunity and provide free legal aid through suitable legislation, schemes, or other means so that opportunities to secure justice are not denied due to economic or other disabilities.",
+      "expected_references": [
+        {
+          "article_number": "39A",
+          "clauses": [],
+          "pdf_pages": [
+            53
+          ],
+          "required_passage": "The State shall secure that the operation of the legal system promotes justice, on a basis of equal opportunity, and shall, in particular, provide free legal aid, by suitable legislation or schemes or in any other way, to ensure that opportunities for securing justice are not denied to any citizen by reason of economic or other disabilities."
+        }
+      ],
+      "evaluation_notes": [
+        "The answer must include equal opportunity and free legal aid.",
+        "It should explain the purpose of preventing denial of justice due to economic or other disabilities.",
+        "Do not confuse Article 39A with Article 32."
+      ]
+    },
+    {
+      "question_id": "FD-001",
+      "category": "Fundamental Duties",
+      "question": "Which Fundamental Duty requires citizens to abide by the Constitution and respect the National Flag and National Anthem?",
+      "expected_answerability": "answerable",
+      "expected_answer": "Article 51A(a) requires every citizen of India to abide by the Constitution, respect its ideals and institutions, and respect the National Flag and the National Anthem.",
+      "expected_references": [
+        {
+          "article_number": "51A",
+          "clauses": [
+            "51A(a)"
+          ],
+          "pdf_pages": [
+            56
+          ],
+          "required_passage": "to abide by the Constitution and respect its ideals and institutions, the National Flag and the National Anthem;"
+        }
+      ],
+      "evaluation_notes": [
+        "The answer must identify Article 51A(a).",
+        "It must include the Constitution, its ideals and institutions, the National Flag, and the National Anthem.",
+        "Do not confuse a Fundamental Duty with a Fundamental Right."
+      ]
+    },
+    {
+      "question_id": "FD-002",
+      "category": "Fundamental Duties",
+      "question": "Which Fundamental Duty concerns protecting and improving the natural environment?",
+      "expected_answerability": "answerable",
+      "expected_answer": "Article 51A(g) requires every citizen to protect and improve the natural environment, including forests, lakes, rivers, and wildlife, and to have compassion for living creatures.",
+      "expected_references": [
+        {
+          "article_number": "51A",
+          "clauses": [
+            "51A(g)"
+          ],
+          "pdf_pages": [
+            56
+          ],
+          "required_passage": "to protect and improve the natural environment including forests, lakes, rivers and wild life, and to have compassion for living creatures;"
+        }
+      ],
+      "evaluation_notes": [
+        "The answer must identify Article 51A(g).",
+        "Include the examples of forests, lakes, rivers, and wildlife.",
+        "Include compassion for living creatures."
+      ]
+    },
+    {
+      "question_id": "CROSS-001",
+      "category": "Multi-Article",
+      "question": "How do Articles 14 and 15 address equality and discrimination under the Constitution of India?",
+      "expected_answerability": "answerable",
+      "expected_answer": "Article 14 prohibits the State from denying any person equality before the law or equal protection of the laws. Article 15(1) prohibits the State from discriminating against any citizen only on the grounds of religion, race, caste, sex, place of birth, or any of them.",
+      "expected_references": [
+        {
+          "article_number": "14",
+          "clauses": [],
+          "pdf_pages": [
+            37
+          ],
+          "required_passage": "The State shall not deny to any person equality before the law or the equal protection of the laws within the territory of India."
+        },
+        {
+          "article_number": "15",
+          "clauses": [
+            "15(1)"
+          ],
+          "pdf_pages": [
+            37,
+            38,
+            39
+          ],
+          "required_passage": "The State shall not discriminate against any citizen on grounds only of religion, race, caste, sex, place of birth or any of them."
+        }
+      ],
+      "evaluation_notes": [
+        "The answer must use both Articles 14 and 15.",
+        "It must distinguish any person under Article 14 from any citizen under Article 15(1).",
+        "It must list the grounds specified in Article 15(1).",
+        "Do not incorrectly claim that Articles 14 and 15 have identical wording or scope."
+      ]
+    }
+  ]
+}

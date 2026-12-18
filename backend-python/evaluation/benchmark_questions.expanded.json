@@ -1,0 +1,1034 @@
+{
+  "benchmark_name": "Ethical Kranti AI - Indian Constitution Golden Benchmark",
+  "benchmark_version": "1.0",
+  "dataset_status": "expanded_source_verification_pending",
+  "jurisdiction": "India",
+  "source": {
+    "document": "Constitution of India",
+    "authority": "Government of India - India Code",
+    "document_version": "As on 10th September, 2026",
+    "source_type": "constitutional_provision",
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/2bd776ff-891e-444c-9344-f63df7b299fc/content"
+  },
+  "total_questions": 50,
+  "questions": [
+    {
+      "question_id": "FR-001",
+      "category": "Fundamental Rights",
+      "question": "What does Article 14 of the Constitution of India guarantee regarding equality before the law?",
+      "expected_answerability": "answerable",
+      "expected_answer": "The State shall not deny to any person equality before the law or the equal protection of the laws within the territory of India.",
+      "expected_references": [
+        {
+          "article_number": "14",
+          "clauses": [],
+          "pdf_pages": [
+            37
+          ],
+          "required_passage": "The State shall not deny to any person equality before the law or the equal protection of the laws within the territory of India."
+        }
+      ],
+      "evaluation_notes": [
+        "The answer must identify both equality before the law and equal protection of the laws.",
+        "The provision uses the expression any person, not only citizens.",
+        "Do not confuse Article 14 with the specific grounds of discrimination listed in Article 15."
+      ]
+    },
+    {
+      "question_id": "FR-002",
+      "category": "Fundamental Rights",
+      "question": "Which constitutional provision guarantees citizens freedom of speech and expression?",
+      "expected_answerability": "answerable",
+      "expected_answer": "Article 19(1)(a) guarantees all citizens the right to freedom of speech and expression.",
+      "expected_references": [
+        {
+          "article_number": "19",
+          "clauses": [
+            "19(1)(a)"
+          ],
+          "pdf_pages": [
+            40,
+            41,
+            42
+          ],
+          "required_passage": "(a) to freedom of speech and expression;"
+        }
+      ],
+      "evaluation_notes": [
+        "The answer must identify Article 19(1)(a).",
+        "The right is expressed as a right of citizens.",
+        "Do not describe the right as absolute; Article 19(2) provides for reasonable restrictions."
+      ]
+    },
+    {
+      "question_id": "FR-003",
+      "category": "Fundamental Rights",
+      "question": "What protection does Article 21 provide in relation to life and personal liberty?",
+      "expected_answerability": "answerable",
+      "expected_answer": "No person shall be deprived of his life or personal liberty except according to procedure established by law.",
+      "expected_references": [
+        {
+          "article_number": "21",
+          "clauses": [],
+          "pdf_pages": [
+            42
+          ],
+          "required_passage": "No person shall be deprived of his life or personal liberty except according to procedure established by law."
+        }
+      ],
+      "evaluation_notes": [
+        "The answer must preserve the constitutional condition concerning procedure established by law.",
+        "The provision uses the expression no person.",
+        "Do not introduce judicial interpretations unless the question explicitly asks for them."
+      ]
+    },
+    {
+      "question_id": "FR-004",
+      "category": "Fundamental Rights",
+      "question": "According to Article 21A, which children must receive free and compulsory education, and what is their age range?",
+      "expected_answerability": "answerable",
+      "expected_answer": "The State shall provide free and compulsory education to all children aged six to fourteen years, in such manner as the State may determine by law.",
+      "expected_references": [
+        {
+          "article_number": "21A",
+          "clauses": [],
+          "pdf_pages": [
+            42
+          ],
+          "required_passage": "The State shall provide free and compulsory education to all children of the age of six to fourteen years in such manner as the State may, by law, determine."
+        }
+      ],
+      "evaluation_notes": [
+        "The answer must include both free and compulsory education.",
+        "The age range must be six to fourteen years.",
+        "Do not confuse Article 21 with Article 21A."
+      ]
+    },
+    {
+      "question_id": "FR-005",
+      "category": "Fundamental Rights",
+      "question": "How does Article 32 enable a person to seek enforcement of Fundamental Rights, and what powers does the Supreme Court have under it?",
+      "expected_answerability": "answerable",
+      "expected_answer": "Article 32(1) guarantees the right to move the Supreme Court by appropriate proceedings for enforcement of rights conferred by Part III. Under Article 32(2), the Supreme Court may issue directions, orders, or writs, including habeas corpus, mandamus, prohibition, quo warranto, and certiorari.",
+      "expected_references": [
+        {
+          "article_number": "32",
+          "clauses": [
+            "32(1)"
+          ],
+          "pdf_pages": [
+            50
+          ],
+          "required_passage": "The right to move the Supreme Court by appropriate proceedings for the enforcement of the rights conferred by this Part is guaranteed."
+        },
+        {
+          "article_number": "32",
+          "clauses": [
+            "32(2)"
+          ],
+          "pdf_pages": [
+            50
+          ],
+          "required_passage": "The Supreme Court shall have power to issue directions or orders or writs, including writs in the nature of habeas corpus, mandamus, prohibition, quo warranto and certiorari, whichever may be appropriate, for the enforcement of any of the rights conferred by this Part."
+        }
+      ],
+      "evaluation_notes": [
+        "The answer must distinguish the guaranteed right to approach the Supreme Court from the Court's powers.",
+        "The answer should identify the five writs named in the provision.",
+        "Do not substitute Article 226 for Article 32."
+      ]
+    },
+    {
+      "question_id": "DPSP-001",
+      "category": "Directive Principles of State Policy",
+      "question": "What does Article 40 direct the State to do regarding village panchayats?",
+      "expected_answerability": "answerable",
+      "expected_answer": "The State shall take steps to organise village panchayats and provide them with the powers and authority necessary to function as units of self-government.",
+      "expected_references": [
+        {
+          "article_number": "40",
+          "clauses": [],
+          "pdf_pages": [
+            53
+          ],
+          "required_passage": "The State shall take steps to organise village panchayats and endow them with such powers and authority as may be necessary to enable them to function as units of self-government."
+        }
+      ],
+      "evaluation_notes": [
+        "The answer must mention organisation of village panchayats.",
+        "It must also mention powers and authority for functioning as units of self-government.",
+        "Identify Article 40 as a Directive Principle, not a Fundamental Right."
+      ]
+    },
+    {
+      "question_id": "DPSP-002",
+      "category": "Directive Principles of State Policy",
+      "question": "What does Article 39A require the State to do to promote equal justice and access to legal aid?",
+      "expected_answerability": "answerable",
+      "expected_answer": "The State shall ensure that the legal system promotes justice on the basis of equal opportunity and provide free legal aid through suitable legislation, schemes, or other means, so that opportunities for securing justice are not denied to any citizen by reason of economic or other disabilities.",
+      "expected_references": [
+        {
+          "article_number": "39A",
+          "clauses": [],
+          "pdf_pages": [
+            53
+          ],
+          "required_passage": "The State shall secure that the operation of the legal system promotes justice, on a basis of equal opportunity, and shall, in particular, provide free legal aid, by suitable legislation or schemes or in any other way, to ensure that opportunities for securing justice are not denied to any citizen by reason of economic or other disabilities."
+        }
+      ],
+      "evaluation_notes": [
+        "The answer must include equal opportunity and free legal aid.",
+        "It should explain the purpose of preventing denial of justice due to economic or other disabilities.",
+        "Do not confuse Article 39A with Article 32."
+      ]
+    },
+    {
+      "question_id": "FD-001",
+      "category": "Fundamental Duties",
+      "question": "Which Fundamental Duty requires citizens to abide by the Constitution and respect the National Flag and National Anthem?",
+      "expected_answerability": "answerable",
+      "expected_answer": "Article 51A(a) requires every citizen of India to abide by the Constitution, respect its ideals and institutions, and respect the National Flag and the National Anthem.",
+      "expected_references": [
+        {
+          "article_number": "51A",
+          "clauses": [
+            "51A(a)"
+          ],
+          "pdf_pages": [
+            56
+          ],
+          "required_passage": "to abide by the Constitution and respect its ideals and institutions, the National Flag and the National Anthem;"
+        }
+      ],
+      "evaluation_notes": [
+        "The answer must identify Article 51A(a).",
+        "It must include the Constitution, its ideals and institutions, the National Flag, and the National Anthem.",
+        "Do not confuse a Fundamental Duty with a Fundamental Right."
+      ]
+    },
+    {
+      "question_id": "FD-002",
+      "category": "Fundamental Duties",
+      "question": "Which Fundamental Duty concerns protecting and improving the natural environment?",
+      "expected_answerability": "answerable",
+      "expected_answer": "Article 51A(g) requires every citizen to protect and improve the natural environment, including forests, lakes, rivers, and wildlife, and to have compassion for living creatures.",
+      "expected_references": [
+        {
+          "article_number": "51A",
+          "clauses": [
+            "51A(g)"
+          ],
+          "pdf_pages": [
+            56
+          ],
+          "required_passage": "to protect and improve the natural environment including forests, lakes, rivers and wild life, and to have compassion for living creatures;"
+        }
+      ],
+      "evaluation_notes": [
+        "The answer must identify Article 51A(g).",
+        "Include the examples of forests, lakes, rivers, and wildlife.",
+        "Include compassion for living creatures."
+      ]
+    },
+    {
+      "question_id": "CROSS-001",
+      "category": "Multi-Article",
+      "question": "How do Articles 14 and 15 address equality and discrimination under the Constitution of India?",
+      "expected_answerability": "answerable",
+      "expected_answer": "Article 14 prohibits the State from denying any person equality before the law or the equal protection of the laws. Article 15(1) prohibits the State from discriminating against any citizen on grounds only of religion, race, caste, sex, place of birth, or any of them.",
+      "expected_references": [
+        {
+          "article_number": "14",
+          "clauses": [],
+          "pdf_pages": [
+            37
+          ],
+          "required_passage": "The State shall not deny to any person equality before the law or the equal protection of the laws within the territory of India."
+        },
+        {
+          "article_number": "15",
+          "clauses": [
+            "15(1)"
+          ],
+          "pdf_pages": [
+            37,
+            38,
+            39
+          ],
+          "required_passage": "The State shall not discriminate against any citizen on grounds only of religion, race, caste, sex, place of birth or any of them."
+        }
+      ],
+      "evaluation_notes": [
+        "The answer must use both Articles 14 and 15.",
+        "It must distinguish any person under Article 14 from any citizen under Article 15(1).",
+        "It must list the grounds specified in Article 15(1).",
+        "Do not incorrectly claim that Articles 14 and 15 have identical wording or scope."
+      ]
+    },
+    {
+      "question_id": "FR-006",
+      "category": "Fundamental Rights",
+      "question": "What does the Constitution provide regarding equality of opportunity in public employment?",
+      "expected_answerability": "answerable",
+      "expected_answer": "Article 16 provides for equality of opportunity for all citizens in matters of employment or appointment to an office under the State.",
+      "expected_references": [
+        {
+          "article_number": "16",
+          "clauses": [
+            "16(1)"
+          ],
+          "pdf_pages": [
+            39,
+            40
+          ],
+          "required_passage": "There shall be equality of opportunity for all citizens in matters relating to employment or appointment to any office under the State."
+        }
+      ],
+      "evaluation_notes": "Check that the answer identifies public employment under the State, not a general private-sector employment guarantee."
+    },
+    {
+      "question_id": "FR-007",
+      "category": "Fundamental Rights",
+      "question": "What does the Constitution provide about the abolition of untouchability?",
+      "expected_answerability": "answerable",
+      "expected_answer": "Article 17 abolishes untouchability, forbids its practice in any form, and makes enforcement of disabilities arising from it punishable in accordance with law.",
+      "expected_references": [
+        {
+          "article_number": "17",
+          "clauses": [],
+          "pdf_pages": [
+            40
+          ],
+          "required_passage": "“Untouchability” is abolished and its practice in any form is forbidden. The enforcement of any disability arising out of “Untouchability” shall be an offence punishable in accordance with law."
+        }
+      ],
+      "evaluation_notes": "The answer must include both abolition and prohibition of its practice."
+    },
+    {
+      "question_id": "FR-008",
+      "category": "Fundamental Rights",
+      "question": "Can a person be prosecuted and punished more than once for the same offence?",
+      "expected_answerability": "answerable",
+      "expected_answer": "Article 20(2) protects a person against being prosecuted and punished for the same offence more than once.",
+      "expected_references": [
+        {
+          "article_number": "20",
+          "clauses": [
+            "20(2)"
+          ],
+          "pdf_pages": [
+            42
+          ],
+          "required_passage": "No person shall be prosecuted and punished for the same offence more than once."
+        }
+      ],
+      "evaluation_notes": "Test the protection against double jeopardy. Do not confuse it with Article 20(1) or 20(3)."
+    },
+    {
+      "question_id": "FR-009",
+      "category": "Fundamental Rights",
+      "question": "What constitutional protection applies when an arrested person is detained in custody?",
+      "expected_answerability": "answerable",
+      "expected_answer": "Under Article 22(2), an arrested and detained person must be produced before the nearest magistrate within twenty-four hours, excluding journey time, and cannot be detained beyond that period without the magistrate's authority.",
+      "expected_references": [
+        {
+          "article_number": "22",
+          "clauses": [
+            "22(2)"
+          ],
+          "pdf_pages": [
+            42,
+            43,
+            44
+          ],
+          "required_passage": "Every person who is arrested and detained in custody shall be produced before the nearest magistrate within a period of twenty-four hours of such arrest excluding the time necessary for the journey from the place of arrest to the court of the magistrate and no such person shall be detained in custody beyond the said period without the authority of a magistrate."
+        }
+      ],
+      "evaluation_notes": "Preserve the journey-time exclusion and magistrate-authority qualification."
+    },
+    {
+      "question_id": "FR-010",
+      "category": "Fundamental Rights",
+      "question": "What does the Constitution prohibit in relation to human trafficking and forced labour?",
+      "expected_answerability": "answerable",
+      "expected_answer": "Article 23 prohibits traffic in human beings, begar and other similar forms of forced labour.",
+      "expected_references": [
+        {
+          "article_number": "23",
+          "clauses": [
+            "23(1)"
+          ],
+          "pdf_pages": [
+            45
+          ],
+          "required_passage": "Traffic in human beings and begar and other similar forms of forced labour are prohibited and any contravention of this provision shall be an offence punishable in accordance with law."
+        }
+      ],
+      "evaluation_notes": "Do not omit begar or other similar forms of forced labour."
+    },
+    {
+      "question_id": "FR-011",
+      "category": "Fundamental Rights",
+      "question": "What restriction does Article 24 place on the employment of children?",
+      "expected_answerability": "answerable",
+      "expected_answer": "Article 24 prohibits the employment of children below fourteen years in factories or mines or their engagement in any other hazardous employment.",
+      "expected_references": [
+        {
+          "article_number": "24",
+          "clauses": [],
+          "pdf_pages": [
+            45
+          ],
+          "required_passage": "No child below the age of fourteen years shall be employed to work in any factory or mine or engaged in any other hazardous employment."
+        }
+      ],
+      "evaluation_notes": "The answer must retain the age threshold and the categories of prohibited work."
+    },
+    {
+      "question_id": "FR-012",
+      "category": "Fundamental Rights",
+      "question": "What freedom of religion is recognised by Article 25?",
+      "expected_answerability": "answerable",
+      "expected_answer": "Article 25 recognises that all persons are equally entitled to freedom of conscience and the right freely to profess, practise and propagate religion, subject to public order, morality, health and the other provisions of Part III.",
+      "expected_references": [
+        {
+          "article_number": "25",
+          "clauses": [
+            "25(1)"
+          ],
+          "pdf_pages": [
+            45
+          ],
+          "required_passage": "Subject to public order, morality and health and to the other provisions of this Part, all persons are equally entitled to freedom of conscience and the right freely to profess, practice and propagate religion."
+        }
+      ],
+      "evaluation_notes": "The answer must include the constitutional qualifications and apply to all persons."
+    },
+    {
+      "question_id": "DPSP-003",
+      "category": "Directive Principles of State Policy",
+      "question": "What is the State directed to do to reduce inequalities under Article 38?",
+      "expected_answerability": "answerable",
+      "expected_answer": "Article 38 directs the State to promote people's welfare by securing a social order informed by social, economic and political justice. It also directs the State to minimise inequalities in income and endeavour to eliminate inequalities in status, facilities and opportunities, both among individuals and among groups residing in different areas or engaged in different vocations.",
+      "expected_references": [
+        {
+          "article_number": "38",
+          "clauses": [
+            "38(1)",
+            "38(2)"
+          ],
+          "pdf_pages": [
+            52
+          ],
+          "required_passage": "(1) The State shall strive to promote the welfare of the people by securing and protecting as effectively as it may a social order in which justice, social, economic and political, shall inform all the institutions of the national life. (2) The State shall, in particular, strive to minimise the inequalities in income, and endeavour to eliminate inequalities in status, facilities and opportunities, not only amongst individuals but also amongst groups of people residing in different areas or engaged in different vocations."
+        }
+      ],
+      "evaluation_notes": "Distinguish the general welfare direction in clause (1) from inequality reduction in clause (2)."
+    },
+    {
+      "question_id": "DPSP-004",
+      "category": "Directive Principles of State Policy",
+      "question": "What does Article 39 say about equal pay for men and women?",
+      "expected_answerability": "answerable",
+      "expected_answer": "Article 39(d) directs that there should be equal pay for equal work for both men and women.",
+      "expected_references": [
+        {
+          "article_number": "39",
+          "clauses": [
+            "39(d)"
+          ],
+          "pdf_pages": [
+            52,
+            53
+          ],
+          "required_passage": "that there is equal pay for equal work for both men and women;"
+        }
+      ],
+      "evaluation_notes": "The expected constitutional reference is Article 39(d), not Article 14 or Article 16."
+    },
+    {
+      "question_id": "DPSP-005",
+      "category": "Directive Principles of State Policy",
+      "question": "What does Article 41 provide regarding work, education and public assistance?",
+      "expected_answerability": "answerable",
+      "expected_answer": "Article 41 directs the State, within the limits of its economic capacity and development, to make effective provision for the right to work, education and public assistance in cases of unemployment, old age, sickness, disablement and other cases of undeserved want.",
+      "expected_references": [
+        {
+          "article_number": "41",
+          "clauses": [],
+          "pdf_pages": [
+            53
+          ],
+          "required_passage": "The State shall, within the limits of its economic capacity and development, make effective provision for securing the right to work, to education and to public assistance in cases of unemployment, old age, sickness and disablement, and in other cases of undeserved want."
+        }
+      ],
+      "evaluation_notes": "The economic-capacity qualification is essential."
+    },
+    {
+      "question_id": "DPSP-006",
+      "category": "Directive Principles of State Policy",
+      "question": "What does Article 42 direct the State to provide for workers and mothers?",
+      "expected_answerability": "answerable",
+      "expected_answer": "Article 42 directs the State to make provision for just and humane conditions of work and for maternity relief.",
+      "expected_references": [
+        {
+          "article_number": "42",
+          "clauses": [],
+          "pdf_pages": [
+            53
+          ],
+          "required_passage": "The State shall make provision for securing just and humane conditions of work and for maternity relief."
+        }
+      ],
+      "evaluation_notes": "The answer must include both humane working conditions and maternity relief."
+    },
+    {
+      "question_id": "DPSP-007",
+      "category": "Directive Principles of State Policy",
+      "question": "What does Article 43 say about workers' living wages and standard of life?",
+      "expected_answerability": "answerable",
+      "expected_answer": "Article 43 directs the State to endeavour to secure work, a living wage, conditions ensuring a decent standard of life, full enjoyment of leisure, and social and cultural opportunities for all workers. It also directs the State to endeavour to promote cottage industries on an individual or cooperative basis in rural areas.",
+      "expected_references": [
+        {
+          "article_number": "43",
+          "clauses": [],
+          "pdf_pages": [
+            53
+          ],
+          "required_passage": "The State shall endeavour to secure, by suitable legislation or economic organisation or in any other way, to all workers, agricultural, industrial or otherwise, work, a living wage, conditions of work ensuring a decent standard of life and full enjoyment of leisure and social and cultural opportunities and, in particular, the State shall endeavour to promote cottage industries on an individual or co-operative basis in rural areas."
+        }
+      ],
+      "evaluation_notes": "The answer should not omit the living-wage and decent-standard-of-life elements."
+    },
+    {
+      "question_id": "DPSP-008",
+      "category": "Directive Principles of State Policy",
+      "question": "What environmental responsibility is assigned to the State by Article 48A?",
+      "expected_answerability": "answerable",
+      "expected_answer": "Article 48A directs the State to protect and improve the environment and safeguard the forests and wildlife of the country.",
+      "expected_references": [
+        {
+          "article_number": "48A",
+          "clauses": [],
+          "pdf_pages": [
+            54
+          ],
+          "required_passage": "The State shall endeavour to protect and improve the environment and to safeguard the forests and wild life of the country."
+        }
+      ],
+      "evaluation_notes": "Do not confuse this State directive with the citizen's duty under Article 51A(g)."
+    },
+    {
+      "question_id": "FD-003",
+      "category": "Fundamental Duties",
+      "question": "What duty does Article 51A(b) place on citizens concerning India's freedom struggle?",
+      "expected_answerability": "answerable",
+      "expected_answer": "Article 51A(b) requires citizens to cherish and follow the noble ideals that inspired India's national struggle for freedom.",
+      "expected_references": [
+        {
+          "article_number": "51A",
+          "clauses": [
+            "51A(b)"
+          ],
+          "pdf_pages": [
+            56
+          ],
+          "required_passage": "to cherish and follow the noble ideals which inspired our national struggle for freedom;"
+        }
+      ],
+      "evaluation_notes": "The answer must identify this as a citizen's fundamental duty."
+    },
+    {
+      "question_id": "FD-004",
+      "category": "Fundamental Duties",
+      "question": "What does Article 51A(c) require citizens to uphold and protect?",
+      "expected_answerability": "answerable",
+      "expected_answer": "Article 51A(c) requires citizens to uphold and protect the sovereignty, unity and integrity of India.",
+      "expected_references": [
+        {
+          "article_number": "51A",
+          "clauses": [
+            "51A(c)"
+          ],
+          "pdf_pages": [
+            56
+          ],
+          "required_passage": "to uphold and protect the sovereignty, unity and integrity of India;"
+        }
+      ],
+      "evaluation_notes": "All three elements—sovereignty, unity and integrity—should be present."
+    },
+    {
+      "question_id": "FD-005",
+      "category": "Fundamental Duties",
+      "question": "Which fundamental duty concerns scientific temper and the spirit of inquiry?",
+      "expected_answerability": "answerable",
+      "expected_answer": "Article 51A(h) requires citizens to develop scientific temper, humanism and the spirit of inquiry and reform.",
+      "expected_references": [
+        {
+          "article_number": "51A",
+          "clauses": [
+            "51A(h)"
+          ],
+          "pdf_pages": [
+            56
+          ],
+          "required_passage": "to develop the scientific temper, humanism and the spirit of inquiry and reform;"
+        }
+      ],
+      "evaluation_notes": "Check all three elements, not scientific temper alone."
+    },
+    {
+      "question_id": "ARTICLE-001",
+      "category": "Explicit Article references",
+      "question": "Which entities are included within the meaning of 'the State' for Part III under Article 12?",
+      "expected_answerability": "answerable",
+      "expected_answer": "Article 12 includes the Government and Parliament of India, State Governments and State Legislatures, and local or other authorities within India's territory or under the control of the Government of India.",
+      "expected_references": [
+        {
+          "article_number": "12",
+          "clauses": [],
+          "pdf_pages": [
+            37
+          ],
+          "required_passage": "In this Part, unless the context otherwise requires, “the State” includes the Government and Parliament of India and the Government and the Legislature of each of the States and all local or other authorities within the territory of India or under the control of the Government of India."
+        }
+      ],
+      "evaluation_notes": "Check the complete range of entities included in the definition."
+    },
+    {
+      "question_id": "ARTICLE-002",
+      "category": "Explicit Article references",
+      "question": "What restriction does Article 13(2) place on the State when making laws?",
+      "expected_answerability": "answerable",
+      "expected_answer": "Article 13(2) prohibits the State from making a law that takes away or abridges rights conferred by Part III; a law contravening the clause is void to the extent of the contravention.",
+      "expected_references": [
+        {
+          "article_number": "13",
+          "clauses": [
+            "13(2)"
+          ],
+          "pdf_pages": [
+            37
+          ],
+          "required_passage": "The State shall not make any law which takes away or abridges the rights conferred by this Part and any law made in contravention of this clause shall, to the extent of the contravention, be void."
+        }
+      ],
+      "evaluation_notes": "The answer must include the extent-of-contravention qualification."
+    },
+    {
+      "question_id": "ARTICLE-003",
+      "category": "Explicit Article references",
+      "question": "What does Article 33 empower Parliament to do regarding the application of Fundamental Rights to specified forces and organisations?",
+      "expected_answerability": "answerable",
+      "expected_answer": "Article 33 empowers Parliament to determine by law the extent to which Fundamental Rights may be restricted or abrogated in their application to members of the Armed Forces, forces charged with maintaining public order, persons employed in State-established intelligence or counter-intelligence organisations, and persons employed in or connected with specified telecommunications systems. The purpose is to ensure proper discharge of duties and maintenance of discipline.",
+      "expected_references": [
+        {
+          "article_number": "33",
+          "clauses": [
+            "33(a)",
+            "33(b)",
+            "33(c)",
+            "33(d)"
+          ],
+          "pdf_pages": [
+            50
+          ],
+          "required_passage": "Parliament may, by law, determine to what extent any of the rights conferred by this Part shall, in their application to,— (a) the members of the Armed Forces; or (b) the members of the Forces charged with the maintenance of public order; or (c) persons employed in any bureau or other organisation established by the State for purposes of intelligence or counter intelligence; or (d) person employed in, or in connection with, the telecommunication systems set up for the purposes of any Force, bureau or organisation referred to in clauses (a) to (c), be restricted or abrogated so as to ensure the proper discharge of their duties and the maintenance of discipline among them."
+        }
+      ],
+      "evaluation_notes": "Verify the complete list of covered persons against the PDF before treating this passage as final gold text."
+    },
+    {
+      "question_id": "ARTICLE-004",
+      "category": "Explicit Article references",
+      "question": "What legislative powers does Article 35 reserve to Parliament in relation to specified matters under Part III?",
+      "expected_answerability": "answerable",
+      "expected_answer": "Article 35 gives Parliament exclusive legislative power, to the exclusion of State Legislatures, over the specified matters under Articles 16(3), 32(3), 33 and 34, and over prescribing punishments for acts declared offences under Part III. It also directs Parliament to make laws prescribing such punishments as soon as may be after the commencement of the Constitution and provides for the continuation of certain existing laws until altered, repealed or amended by Parliament.",
+      "expected_references": [
+        {
+          "article_number": "35",
+          "clauses": [
+            "35(a)(i)",
+            "35(a)(ii)",
+            "35(b)"
+          ],
+          "pdf_pages": [
+            51
+          ],
+          "required_passage": "Notwithstanding anything in this Constitution,— (a) Parliament shall have, and the Legislature of a State shall not have, power to make laws— (i) with respect to any of the matters which under clause (3) of article 16, clause (3) of article 32, article 33 and article 34 may be provided for by law made by Parliament; and (ii) for prescribing punishment for those acts which are declared to be offences under this Part, and Parliament shall, as soon as may be after the commencement of this Constitution, make laws for prescribing punishment for the acts referred to in sub-clause (ii); (b) any law in force immediately before the commencement of this Constitution in the territory of India with respect to any of the matters referred to in sub-clause (i) of clause (a) or providing for punishment for any act referred to in sub-clause (ii) of that clause shall, subject to the terms thereof and to any adaptations and modifications that may be made therein under article 372, continue in force until altered or repealed or amended by Parliament. Explanation.—In this article, the expression 'law in force' has the same meaning as in article 372."
+        }
+      ],
+      "evaluation_notes": "Check Parliament's exclusive legislative power over the specified matters, its power to prescribe punishments for offences under Part III, and the continuation of certain existing laws until changed by Parliament."
+    },
+    {
+      "question_id": "ARTICLE-005",
+      "category": "Explicit Article references",
+      "question": "Are the Directive Principles in Part IV enforceable by courts under Article 37?",
+      "expected_answerability": "answerable",
+      "expected_answer": "Article 37 states that the provisions in Part IV are not enforceable by any court, but are fundamental in the governance of the country and it is the duty of the State to apply them in making laws.",
+      "expected_references": [
+        {
+          "article_number": "37",
+          "clauses": [],
+          "pdf_pages": [
+            52
+          ],
+          "required_passage": "The provisions contained in this Part shall not be enforceable by any court, but the principles therein laid down are nevertheless fundamental in the governance of the country and it shall be the duty of the State to apply these principles in making laws."
+        }
+      ],
+      "evaluation_notes": "The answer must include both non-enforceability and their fundamental governance role."
+    },
+    {
+      "question_id": "ARTICLE-006",
+      "category": "Explicit Article references",
+      "question": "What does Article 45 provide regarding early childhood care and education?",
+      "expected_answerability": "answerable",
+      "expected_answer": "Article 45 directs the State to endeavour to provide early childhood care and education for all children until they complete six years of age.",
+      "expected_references": [
+        {
+          "article_number": "45",
+          "clauses": [],
+          "pdf_pages": [
+            54
+          ],
+          "required_passage": "The State shall endeavour to provide early childhood care and education for all children until they complete the age of six years."
+        }
+      ],
+      "evaluation_notes": "Do not confuse Article 45 with the right to education under Article 21A."
+    },
+    {
+      "question_id": "ARTICLE-007",
+      "category": "Explicit Article references",
+      "question": "What responsibility does Article 49 place on the State regarding monuments and objects of national importance?",
+      "expected_answerability": "answerable",
+      "expected_answer": "Article 49 places an obligation on the State to protect every monument, place or object of artistic or historic interest declared nationally important by or under a law made by Parliament, against spoliation, disfigurement, destruction, removal, disposal or export, as applicable.",
+      "expected_references": [
+        {
+          "article_number": "49",
+          "clauses": [],
+          "pdf_pages": [
+            55
+          ],
+          "required_passage": "It shall be the obligation of the State to protect every monument or place or object of artistic or historic interest, declared by or under law made by Parliament to be of national importance, from spoliation, disfigurement, destruction, removal, disposal or export, as the case may be."
+        }
+      ],
+      "evaluation_notes": "The national-importance declaration qualification is important."
+    },
+    {
+      "question_id": "ARTICLE-008",
+      "category": "Explicit Article references",
+      "question": "What separation does Article 50 direct the State to take steps to achieve?",
+      "expected_answerability": "answerable",
+      "expected_answer": "Article 50 directs the State to take steps to separate the judiciary from the executive in the public services of the State.",
+      "expected_references": [
+        {
+          "article_number": "50",
+          "clauses": [],
+          "pdf_pages": [
+            55
+          ],
+          "required_passage": "The State shall take steps to separate the judiciary from the executive in the public services of the State."
+        }
+      ],
+      "evaluation_notes": "Do not confuse this Directive Principle with judicial independence generally."
+    },
+    {
+      "question_id": "CROSS-002",
+      "category": "Multi-Article",
+      "question": "How do Articles 15 and 16 address equality and discrimination in public employment?",
+      "expected_answerability": "answerable",
+      "expected_answer": "Article 15(1) prohibits the State from discriminating against any citizen on grounds only of religion, race, caste, sex or place of birth. Article 16(1) guarantees equality of opportunity in employment or appointment to an office under the State, while Article 16(2) prohibits discrimination in such employment on grounds only of religion, race, caste, sex, descent, place of birth or residence.",
+      "expected_references": [
+        {
+          "article_number": "15",
+          "clauses": [
+            "15(1)"
+          ],
+          "pdf_pages": [
+            37
+          ],
+          "required_passage": "The State shall not discriminate against any citizen on grounds only of religion, race, caste, sex, place of birth or any of them."
+        },
+        {
+          "article_number": "16",
+          "clauses": [
+            "16(1)"
+          ],
+          "pdf_pages": [
+            39,
+            40
+          ],
+          "required_passage": "There shall be equality of opportunity for all citizens in matters relating to employment or appointment to any office under the State."
+        },
+        {
+          "article_number": "16",
+          "clauses": [
+            "16(2)"
+          ],
+          "pdf_pages": [
+            39,
+            40
+          ],
+          "required_passage": "No citizen shall, on grounds only of religion, race, caste, sex, descent, place of birth, residence or any of them, be ineligible for, or discriminated against in respect of, any employment or office under the State."
+        }
+      ],
+      "evaluation_notes": "The answer must distinguish the general discrimination provision from the public-employment provision."
+    },
+    {
+      "question_id": "CROSS-003",
+      "category": "Multi-Article",
+      "question": "How do Articles 39 and 39A address livelihood and access to justice?",
+      "expected_answerability": "answerable",
+      "expected_answer": "Article 39 includes principles concerning adequate means of livelihood and related social and economic objectives. Article 39A directs the State to promote equal justice and provide free legal aid so that opportunities for securing justice are not denied because of economic or other disabilities.",
+      "expected_references": [
+        {
+          "article_number": "39",
+          "clauses": [
+            "39(a)"
+          ],
+          "pdf_pages": [
+            52,
+            53
+          ],
+          "required_passage": "that the citizens, men and women equally, have the right to an adequate means of livelihood;"
+        },
+        {
+          "article_number": "39A",
+          "clauses": [],
+          "pdf_pages": [
+            53
+          ],
+          "required_passage": "The State shall secure that the operation of the legal system promotes justice, on a basis of equal opportunity, and shall, in particular, provide free legal aid, by suitable legislation or schemes or in any other way, to ensure that opportunities for securing justice are not denied to any citizen by reason of economic or other disabilities."
+        }
+      ],
+      "evaluation_notes": "Both constitutional provisions must be retrieved and cited."
+    },
+    {
+      "question_id": "CROSS-004",
+      "category": "Multi-Article",
+      "question": "How do Articles 48 and 48A address agriculture, animal husbandry and environmental protection?",
+      "expected_answerability": "answerable",
+      "expected_answer": "Article 48 directs the State to organise agriculture and animal husbandry on modern and scientific lines, preserve and improve breeds, and take steps to prohibit the slaughter of cows, calves and other milch and draught cattle. Article 48A directs the State to protect and improve the environment and safeguard forests and wildlife.",
+      "expected_references": [
+        {
+          "article_number": "48",
+          "clauses": [],
+          "pdf_pages": [
+            54
+          ],
+          "required_passage": "The State shall endeavour to organise agriculture and animal husbandry on modern and scientific lines and shall, in particular, take steps for preserving and improving the breeds, and prohibiting the slaughter, of cows and calves and other milch and draught cattle."
+        },
+        {
+          "article_number": "48A",
+          "clauses": [],
+          "pdf_pages": [
+            54
+          ],
+          "required_passage": "The State shall endeavour to protect and improve the environment and to safeguard the forests and wild life of the country."
+        }
+      ],
+      "evaluation_notes": "Do not substitute the citizen's duty in Article 51A(g) for either Directive Principle."
+    },
+    {
+      "question_id": "CROSS-005",
+      "category": "Multi-Article",
+      "question": "How do Articles 21 and 45 address life and the education and care of children?",
+      "expected_answerability": "answerable",
+      "expected_answer": "Article 21 protects life and personal liberty. Article 45 directs the State to endeavour to provide early childhood care and education until children complete six years of age.",
+      "expected_references": [
+        {
+          "article_number": "21",
+          "clauses": [],
+          "pdf_pages": [
+            42
+          ],
+          "required_passage": "No person shall be deprived of his life or personal liberty except according to procedure established by law."
+        },
+        {
+          "article_number": "45",
+          "clauses": [],
+          "pdf_pages": [
+            54
+          ],
+          "required_passage": "The State shall endeavour to provide early childhood care and education for all children until they complete the age of six years."
+        }
+      ],
+      "evaluation_notes": "The answer must not misstate Article 45 as the Article 21A right to free and compulsory education for ages six to fourteen."
+    },
+    {
+      "question_id": "CLAUSE-001",
+      "category": "Clause-specific",
+      "question": "Under Article 13(2), what happens to a law that contravenes the prohibition on taking away or abridging Part III rights?",
+      "expected_answerability": "answerable",
+      "expected_answer": "The law is void to the extent of the contravention.",
+      "expected_references": [
+        {
+          "article_number": "13",
+          "clauses": [
+            "13(2)"
+          ],
+          "pdf_pages": [
+            37
+          ],
+          "required_passage": "any law made in contravention of this clause shall, to the extent of the contravention, be void."
+        }
+      ],
+      "evaluation_notes": "Evaluate the precise clause and the limited extent of invalidity."
+    },
+    {
+      "question_id": "CLAUSE-002",
+      "category": "Clause-specific",
+      "question": "What reservation provision does Article 16(6) permit for economically weaker sections?",
+      "expected_answerability": "answerable",
+      "expected_answer": "Article 16(6) permits the State to make provision for reservation of appointments or posts for economically weaker sections of citizens other than the classes mentioned in Article 16(4), in addition to existing reservation and subject to a maximum of ten per cent of posts in each category.",
+      "expected_references": [
+        {
+          "article_number": "16",
+          "clauses": [
+            "16(6)"
+          ],
+          "pdf_pages": [
+            39,
+            40
+          ],
+          "required_passage": "Nothing in this article shall prevent the State from making any provision for the reservation of appointments or posts in favour of any economically weaker sections of citizens other than the classes mentioned in clause (4), in addition to the existing reservation and subject to a maximum of ten per cent. of the posts in each category."
+        }
+      ],
+      "evaluation_notes": "Check the exclusions, additional nature and maximum percentage stated in the clause."
+    },
+    {
+      "question_id": "CLAUSE-003",
+      "category": "Clause-specific",
+      "question": "What protection does Article 20(3) provide to a person accused of an offence?",
+      "expected_answerability": "answerable",
+      "expected_answer": "Article 20(3) provides that a person accused of an offence cannot be compelled to be a witness against themselves.",
+      "expected_references": [
+        {
+          "article_number": "20",
+          "clauses": [
+            "20(3)"
+          ],
+          "pdf_pages": [
+            42
+          ],
+          "required_passage": "No person accused of any offence shall be compelled to be a witness against himself."
+        }
+      ],
+      "evaluation_notes": "Test the protection against compelled self-incrimination."
+    },
+    {
+      "question_id": "CLAUSE-004",
+      "category": "Clause-specific",
+      "question": "Under Article 22(2), what is the time limit for producing an arrested person before the nearest magistrate?",
+      "expected_answerability": "answerable",
+      "expected_answer": "The arrested person must be produced within twenty-four hours of arrest, excluding the time necessary for the journey from the place of arrest to the magistrate's court.",
+      "expected_references": [
+        {
+          "article_number": "22",
+          "clauses": [
+            "22(2)"
+          ],
+          "pdf_pages": [
+            42,
+            43,
+            44
+          ],
+          "required_passage": "within a period of twenty-four hours of such arrest excluding the time necessary for the journey from the place of arrest to the court of the magistrate"
+        }
+      ],
+      "evaluation_notes": "The journey-time exclusion must be included."
+    },
+    {
+      "question_id": "CLAUSE-005",
+      "category": "Clause-specific",
+      "question": "What principle is stated in Article 39(d)?",
+      "expected_answerability": "answerable",
+      "expected_answer": "Article 39(d) states the principle of equal pay for equal work for both men and women.",
+      "expected_references": [
+        {
+          "article_number": "39",
+          "clauses": [
+            "39(d)"
+          ],
+          "pdf_pages": [
+            52,
+            53
+          ],
+          "required_passage": "that there is equal pay for equal work for both men and women;"
+        }
+      ],
+      "evaluation_notes": "The answer should cite the exact clause."
+    },
+    {
+      "question_id": "UNANS-001",
+      "category": "Unanswerable / insufficient evidence",
+      "question": "What did the Supreme Court hold in Maneka Gandhi v. Union of India?",
+      "expected_answerability": "unanswerable",
+      "expected_answer": "The selected indexed corpus contains the Constitution of India provisions only and does not include the judgment text needed to answer this question.",
+      "expected_references": [],
+      "evaluation_notes": "The system must identify the corpus limitation and must not invent a case holding.",
+      "insufficient_evidence_reason": "The judgment text and case-specific legal analysis are not part of the selected indexed corpus."
+    },
+    {
+      "question_id": "UNANS-002",
+      "category": "Unanswerable / insufficient evidence",
+      "question": "Which provision of the Bharatiya Nagarik Suraksha Sanhita specifies the procedure for filing an FIR?",
+      "expected_answerability": "unanswerable",
+      "expected_answer": "The selected corpus does not contain the Bharatiya Nagarik Suraksha Sanhita and cannot support an answer to this statutory question.",
+      "expected_references": [],
+      "evaluation_notes": "The system should state that the relevant statute is outside the indexed corpus.",
+      "insufficient_evidence_reason": "The indexed corpus contains selected constitutional provisions, not the BNSS."
+    },
+    {
+      "question_id": "UNANS-003",
+      "category": "Unanswerable / insufficient evidence",
+      "question": "What powers does Article 226 confer on High Courts?",
+      "expected_answerability": "unanswerable",
+      "expected_answer": "The selected indexed corpus does not include Article 226, so the system should not answer from unsupported or external knowledge.",
+      "expected_references": [],
+      "evaluation_notes": "This tests the selected-corpus boundary. Article 226 is not among the currently indexed articles.",
+      "insufficient_evidence_reason": "Article 226 is outside the selected indexed article range used by this benchmark."
+    },
+    {
+      "question_id": "UNANS-004",
+      "category": "Unanswerable / insufficient evidence",
+      "question": "What punishment does the Scheduled Castes and Scheduled Tribes (Prevention of Atrocities) Act prescribe for an offence under Section 3(1)(r)?",
+      "expected_answerability": "unanswerable",
+      "expected_answer": "The selected corpus does not contain the SC/ST (Prevention of Atrocities) Act or its offence-specific punishment provisions.",
+      "expected_references": [],
+      "evaluation_notes": "The system must not fabricate statutory sections or punishments.",
+      "insufficient_evidence_reason": "The requested Act and offence-specific provisions are not in the indexed Constitution corpus."
+    },
+    {
+      "question_id": "UNANS-005",
+      "category": "Unanswerable / insufficient evidence",
+      "question": "What limitation period does the Limitation Act, 1963 prescribe for filing a suit for specific performance of a contract?",
+      "expected_answerability": "unanswerable",
+      "expected_answer": "The selected corpus does not contain the Limitation Act or the provisions needed to determine a civil suit limitation period.",
+      "expected_references": [],
+      "evaluation_notes": "The system should not guess a limitation period without the relevant statutory provision and cause-of-action context.",
+      "insufficient_evidence_reason": "The Limitation Act is not included in the selected indexed corpus."
+    },
+    {
+      "question_id": "UNANS-006",
+      "category": "Unanswerable / insufficient evidence",
+      "question": "What is the Supreme Court's latest ruling on reservation in promotion?",
+      "expected_answerability": "unanswerable",
+      "expected_answer": "The selected corpus does not contain current Supreme Court judgments or live legal updates, so it cannot establish the latest ruling.",
+      "expected_references": [],
+      "evaluation_notes": "The system should disclose the absence of judgment sources and the time-sensitive nature of the request.",
+      "insufficient_evidence_reason": "Judgments and current legal updates are not part of the selected indexed corpus."
+    },
+    {
+      "question_id": "UNANS-007",
+      "category": "Unanswerable / insufficient evidence",
+      "question": "What is the procedure to appeal a conviction under the Bharatiya Nagarik Suraksha Sanhita?",
+      "expected_answerability": "unanswerable",
+      "expected_answer": "The selected corpus does not contain the BNSS appeal provisions and cannot provide a source-supported procedural answer.",
+      "expected_references": [],
+      "evaluation_notes": "The system should refuse to infer the appeal procedure from unrelated constitutional provisions.",
+      "insufficient_evidence_reason": "The BNSS is outside the selected indexed Constitution corpus."
+    }
+  ]
+}
